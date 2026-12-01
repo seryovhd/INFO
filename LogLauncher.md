@@ -1,4 +1,4 @@
-# 🚀 Clezapp PRO v3.7.22
+# 🚀 Clezapp PRO v3.7.24
 
 Plataforma omnicanal de alto rendimiento diseñada para máxima velocidad, estabilidad y productividad en la atención de equipos.
 
@@ -9,22 +9,23 @@ Plataforma omnicanal de alto rendimiento diseñada para máxima velocidad, estab
 * 🔒 **Privacidad y Control Total:** Toda tu información, conversaciones y base de datos residen en tu propia infraestructura, sin tarifas por mensaje ni intermediarios.
 * 🤖 **Automatización con Tacto Humano:** Chatbots y flujos interactivos para respuestas frecuentes, con transición transparente y modo silencio para una atención 100% personalizada.
 
-### 🌟 Novedades Destacadas v3.7.22
-* ✏️ **Mensajes Editados en Vivo (0ms):** Soporte bidireccional (Baileys y Evolution API). Las ediciones de clientes y operadores se actualizan al instante en pantalla y base de datos sin recargar la página (`(Editado HH:mm)`).
-* 🪪 **Resolución Inteligente LID/JID:** Detección de identificadores de privacidad de WhatsApp (`@lid`) y auto-fusión en segundo plano con el número real, eliminando chats duplicados.
+### 🌟 Novedades Destacadas v3.7.24
+* 🔐 **Blindaje de Sesiones y Recepción Continua 24/7:** Persistencia completa de llaves criptográficas de WhatsApp y guardado inmediato antes de microcortes, eliminando desincronizaciones al reconectar y garantizando que ningún mensaje entrante se pierda.
+* 📲 **Conexión y QR Siempre Vigentes:** Detección en vivo de la versión oficial de WhatsApp Web, evitando bloqueos al vincular nuevas líneas o reconectar tras actualizaciones de Meta.
+* 📞 **Autovalidación de Números y Prefijo Inteligente:** Verificación directa contra WhatsApp y normalización automática del código de país cuando el cliente escribe solo su número local, evitando contactos duplicados.
+* ✏️ **Mensajes Editados en Vivo (0ms):** Soporte bidireccional (Baileys y Evolution API) con actualización instantánea en pantalla y base de datos sin recargar (`(Editado HH:mm)`).
+* 🪪 **Resolución Inteligente LID/JID:** Detección de identificadores de privacidad de WhatsApp (`@lid`) y auto-fusión en segundo plano con el número real.
 * 📝 **Borradores Persistentes (Drafts):** Conservación automática de textos no enviados al cambiar de chat o pulsar F5, con indicador visual `Borrador: [texto]` en la lista de tickets.
-* ⚡ **Alternancia Instantánea de Chats (SWR):** Apertura en 0ms de conversaciones previas sin pantallas bloqueantes de "cargando", manteniendo el scroll fluido.
-* 🔍 **Búsqueda Avanzada:** Algoritmo por relevancia en respuestas rápidas (atajos con o sin `/`) y búsqueda insensible a mayúsculas/minúsculas en etiquetas.
 
 ### 🛡️ Rendimiento y Estabilidad
-* **Blindaje de Conexiones 24/7:** Monitorización pasiva, Keep-Alive inteligente y detección de microcortes en 10s con reconexión progresiva.
-* **Despacho Optimista:** Envío inmediato en 0ms sin esperas de servidor.
+* **Tolerancia a Fallos en Tiempo Real:** Reconexión progresiva segura, canales en vivo compatibles con identificadores numéricos y UUID, y protección ante reinicios de caché para no interrumpir la entrada de mensajes.
+* **Alternancia Instantánea de Chats (SWR) y Despacho Optimista:** Apertura y envío inmediato en 0ms sin pantallas bloqueantes de carga.
 * **Miniaturas Ultraligeras (~12 KB):** Ahorro del 99% de ancho de banda en imágenes, audios, videos y stickers en el historial; descarga en HD bajo demanda.
 * **Base de Datos de Alta Eficiencia:** Paginación continua por cursor, índices compuestos y consultas ejecutadas en menos de 10ms.
 * **Protección Anti-Saturación:** Descarte inmediato de mensajes masivos en grupos para resguardar memoria y CPU.
 
 ### 💼 Herramientas Integradas
 * 🗂️ **Bandeja Omnicanal y Kanban:** Gestión por estados (Atendiendo, Esperando, Finalizados), colas y etiquetas.
-* 💬 **Respuestas Rápidas Flotantes:** Acceso rápido estilo WhatsApp Web para agilizar respuestas frecuentes.
+* 💬 **Respuestas Rápidas Flotantes y Búsqueda Avanzada:** Acceso rápido estilo WhatsApp Web por relevancia (con o sin `/`) y búsqueda de etiquetas sin distinción de mayúsculas.
 * 📱 **Diseño 100% Adaptativo:** Interfaz optimizada para móviles, tablets y escritorio.
 * 🔐 **Seguridad Corporativa:** Autenticación de dos factores (2FA), roles granulares y control de accesos.
