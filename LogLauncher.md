@@ -1,4 +1,4 @@
-# 🚀 Clezapp PRO v3.8.0
+# 🚀 Clezapp PRO v3.8.1
 
 Plataforma omnicanal de alto rendimiento diseñada para máxima velocidad, estabilidad y productividad en la atención de equipos.
 
@@ -12,10 +12,13 @@ Plataforma omnicanal de alto rendimiento diseñada para máxima velocidad, estab
 ### 🌟 Novedades Destacadas
 * 🧠 **Agente de IA Multi-Proveedor (`/prompts`):** Soporte nativo para **Google Gemini (`gemini-3.5-flash-lite`), OpenAI, DeepSeek, Groq y OpenRouter**, con botón **Probar IA**, transcripción de notas de voz, base de conocimiento editable y **sincronización automática externa desde URL (`.md` / `.txt`)** cada 5 minutos con respaldo local y botón **Sincronizar ahora**.
 * 🤝 **Control Híbrido Bot ↔ Humano en Vivo:** Interruptor **Bot | Humano** en cada ticket con transición automática al aceptar o responder manualmente, reactivación inteligente al devolver tickets a *Esperando*, mensajes personalizados de bienvenida/salida (`{{nombre}}`) y convivencia fluida con **Typebot**.
-* 📝 **Notas Internas Automáticas y Banners Adaptativos:** Resúmenes internos en tiempo real (`🔒🤖: ...`) visibles en el chat y en la vista previa (*Espiar*), con cierre individual (`X`), botón **Ocultar todo ✕**, diseño compacto para móviles y limpieza automática al cerrar el ticket.
+* 📝 **Notas Internas Automáticas y Diferenciadas:** Resúmenes internos de la IA (`🔒🤖: ...`) visibles en el chat y en la vista previa (*Espiar*) con limpieza automática al cerrar el ticket; notas manuales de asesores diferenciadas en tono azul de alto contraste (conservadas tras el cierre), cierre individual (`X`) y botón **Ocultar todo ✕**.
+* 📱 **Cabecera Móvil Inteligente:** En pantallas pequeñas, botones compactos solo con íconos (**Bot**, **Humano**, **Resolver**) y ocultamiento automático de controles y avisos de IA en departamentos sin agente activo.
+* 💟 **Stickers Animados y en Video:** Reproducción directa de stickers `.webp` animados en la burbuja del chat y soporte nativo en el visor para stickers en formato video (`.mp4` / `.webm`).
+* ⚡ **Aceptación Instantánea y Auto-Fusión LID Periódica:** Aceptación de tickets sin bloqueos (marcado como leído y mensaje de despedida en segundo plano) y barrido automático cada 10 minutos para unificar contactos duplicados confirmados (`LID ↔ Número real`).
+* 📲 **Conexión y QR Siempre Vigentes (Anti-Error 405):** Detección en vivo de la versión oficial de WhatsApp Web sin cachear respaldos obsoletos e invalidación inmediata ante rechazos `405`, garantizando la generación instantánea del QR.
 * ⏱️ **Ciclo de Vida e Inactividad Configurable:** Palabras clave insensibles a mayúsculas/minúsculas (separadas por coma) para finalizar o reiniciar conversaciones desde cero tanto en Agentes IA como en Typebot, reinicio híbrido de contexto al cerrar y cierre automático por inactividad con aviso previo.
 * 🔐 **Blindaje de Sesiones y Recepción Continua 24/7:** Persistencia completa de llaves criptográficas de WhatsApp y guardado inmediato antes de microcortes, eliminando desincronizaciones al reconectar y garantizando que ningún mensaje entrante se pierda.
-* 📲 **Conexión y QR Siempre Vigentes:** Detección en vivo de la versión oficial de WhatsApp Web, evitando bloqueos al vincular nuevas líneas o reconectar tras actualizaciones de Meta.
 * 📞 **Autovalidación de Números y Prefijo Inteligente:** Verificación directa contra WhatsApp y normalización automática del código de país cuando el cliente escribe solo su número local, evitando contactos duplicados.
 * ✏️ **Mensajes Editados en Vivo (0ms):** Soporte bidireccional (Baileys y Evolution API) con actualización instantánea en pantalla y base de datos sin recargar (`(Editado HH:mm)`).
 * 🪪 **Resolución Inteligente LID/JID:** Detección de identificadores de privacidad de WhatsApp (`@lid`) y auto-fusión en segundo plano con el número real.
